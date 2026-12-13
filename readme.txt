@@ -2,3 +2,6 @@ Git is a distributed version control system.
 Git is free software distributed under the GPL.
 Git has a mutable index called stage.
 Git tracks changes.
+
+git branch -M main  # 将当前所在的分支重命名为 main。
+git push origin main
